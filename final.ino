@@ -1,11 +1,11 @@
 /*
 Final Project Code
-Desky Buddy (Hopefully)
-Proper linking
+Desky Buddy & Study Timer
+George
 */
 
 #include <Adafruit_SSD1306.h> // includes the libraries needed
-#include <FluxGarage_RoboEyes.h>
+#include <FluxGarage_RoboEyes.h> // imported library
 #include <Servo.h>
 
 #define SCREEN_WIDTH 128 // OLED display width, in pixels
